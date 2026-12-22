@@ -21,7 +21,7 @@
 - 🔥 I use **Firebase** for the backend: Authentication, Cloud Firestore, Realtime Database, Cloud Storage, Cloud Functions and Push Notifications (FCM).
 - 🧱 I care about clean architecture and state management with **Provider, Riverpod, GetX and BLoC**.
 - 🎨 I turn Figma designs into smooth, responsive, pixel-perfect UIs.
-- 🔭 Currently working on: **Music Player**
+- 🔭 Currently working on: **Browser**
 - 🌱 Currently learning: **Riverpod, Clean Architecture, CI/CD for Flutter**
 - 🤝 Open to: **freelance Flutter projects, collaborations and open-source contributions**
 - 💬 Ask me about: **Flutter, Dart, Firebase, REST APIs and app publishing**
@@ -86,6 +86,11 @@
       <h3>🌤️ <a href="https://github.com/nikhilchoudharyy/minimal-weather-app">Weather App</a></h3>
       <p>Live conditions and forecasts for your location or any searched city.</p>
       <sub><code>Flutter</code> <code>REST API</code> <code>Geolocator</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌤️ <a href="https://github.com/nikhilchoudharyy/save-up">Save Up</a></h3>
+      <p>Track spending, save smarter, achieve goals — powered by AI.</p>
+      <sub><code>Flutter</code> <code>REST API</code> <code>Riverpod</code></sub>
     </td>
   </tr>
 </table>
